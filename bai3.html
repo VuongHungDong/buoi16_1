@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài tập 3 - Duyệt và sửa nội dung</title>
+  <style>
+    body {
+      background-color: #d5c3b8; /* màu nền be */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background-color: #d5c3b8;
+      padding: 100px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    p {
+      margin: 6px 0;
+    }
+
+    button {
+      background-color: #2f3a47;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      margin-top: 10px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #445566;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <p>Đoạn 1</p>
+    <p>Đoạn 2</p>
+    <button onclick="editText()">Sửa văn bản</button>
+  </div>
+
+  <script>
+    function editText() {
+      let paragraphs = document.getElementsByTagName("p");
+      for (let i = 0; i < paragraphs.length; i++) {
+        paragraphs[i].innerText += " (đã sửa)";
+      }
+    }
+  </script>
+</body>
+</html>
